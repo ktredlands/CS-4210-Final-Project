@@ -152,20 +152,6 @@ The Kaggle `Games.csv` file does not contain a separate neutral-site column. The
 
 If a local dataset includes a `neutral` column, neutral-site games are excluded from the default home-court model. This prevents neutral games from being incorrectly treated as ordinary home games.
 
-## Generated Files
-
-After training and evaluation, the project creates:
-
-```text
-data/kaggle-games.csv
-outputs/nba_model.joblib
-outputs/processed_games.csv
-outputs/evaluation_metrics.json
-outputs/confusion_matrix.png
-```
-
-These generated files are ignored by Git and do not need to be committed to the repository.
-
 ## Limitations
 
 The model does not fully account for injuries, starting lineups, trades, coaching changes, travel conditions, or unexpected player performances. NBA games are uncertain, so the model will sometimes make incorrect predictions.
