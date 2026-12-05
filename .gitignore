@@ -1,0 +1,25 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env/
+
+# Jupyter and editor files
+.ipynb_checkpoints/
+.vscode/
+*.swp
+.streamlit/
+
+# Local data, download caches, and generated outputs
+data/
+outputs/
+models/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
